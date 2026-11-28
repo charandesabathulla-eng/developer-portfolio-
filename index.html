@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charan Desabattula | Backend Developer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080f1e;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+header {
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111c30;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #38bdf8;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero .tag {
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+  padding: 6px 16px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 43px;
+  color: white;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero h2 {
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #a5b4c5;
+  max-width: 650px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 25px 8px 0;
+  padding: 12px 24px;
+  background: #0284c7;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.btn:hover {
+  background: #0369a1;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #38bdf8;
+}
+
+section {
+  padding: 65px 9%;
+}
+
+.title {
+  text-align: center;
+  color: #38bdf8;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #142239;
+  padding: 25px;
+  border-radius: 14px;
+  margin: 15px 0;
+  border: 1px solid #263b55;
+}
+
+.card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.skill {
+  background: #142239;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #263b55;
+}
+
+.skill span {
+  display: block;
+  color: #38bdf8;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.project-label {
+  color: #38bdf8;
+  font-size: 13px;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+footer {
+  background: #111c30;
+  text-align: center;
+  padding: 22px;
+  color: #94a3b8;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 6px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero h2 {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CHARAN.DEV</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">Aspiring Developer | Open to Learning</div>
+
+  <h1>Hi, I'm <span>Charan Desabattula</span></h1>
+
+  <h2>Beginner Backend Developer</h2>
+
+  <p>
+    Passionate about programming, backend technologies,
+    database management and API development.
+    Exploring new technologies and building my skills
+    through continuous learning and practice.
+  </p>
+
+  <div>
+    <a href="#projects" class="btn">Explore Projects</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2 class="title">About Me</h2>
+
+  <div class="card">
+    <p>
+      Hello! I'm Charan Desabattula, an aspiring Backend
+      Developer at the beginning of my software development
+      journey.
+
+      I am currently learning programming fundamentals,
+      database management, server-side development and
+      REST API concepts.
+
+      I enjoy solving problems, exploring new technologies
+      and improving my coding skills through hands-on
+      practice. My goal is to become a skilled software
+      developer and contribute to innovative projects.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="title">Technical Skills</h2>
+
+  <div class="skills">
+    <div class="skill">Python<span>Beginner</span></div>
+    <div class="skill">Java<span>Beginner</span></div>
+    <div class="skill">Node.js<span>Learning</span></div>
+    <div class="skill">SQL & MySQL<span>Beginner</span></div>
+    <div class="skill">MongoDB<span>Basic Knowledge</span></div>
+    <div class="skill">REST APIs<span>Learning</span></div>
+    <div class="skill">HTML & CSS<span>Basic</span></div>
+    <div class="skill">Git & GitHub<span>Beginner</span></div>
+    <div class="skill">Database Management<span>Fundamentals</span></div>
+    <div class="skill">Problem Solving<span>Developing Skills</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="title">Learning Projects</h2>
+
+  <div class="card">
+    <h3>Student Management System</h3>
+    <p>
+      A practice project to understand student records,
+      CRUD operations and database management concepts.
+    </p>
+    <p><strong>Technologies:</strong> Python, SQL</p>
+    <span class="project-label">Practice Project</span>
+  </div>
+
+  <div class="card">
+    <h3>Basic REST API</h3>
+    <p>
+      Exploring API endpoints, HTTP methods and
+      fundamental server-side development concepts.
+    </p>
+    <p><strong>Technologies:</strong> Node.js, Express</p>
+    <span class="project-label">Learning Project</span>
+  </div>
+
+  <div class="card">
+    <h3>Personal Portfolio Website</h3>
+    <p>
+      A personal website showcasing my technical skills,
+      learning journey and development interests.
+    </p>
+    <p><strong>Technologies:</strong> HTML, CSS</p>
+    <span class="project-label">Personal Project</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title">Let's Connect</h2>
+
+  <div class="card contact">
+    <p>
+      Always excited to learn, collaborate and participate
+      in hackathons and innovative projects.
+    </p>
+
+    <a class="btn"
+       href="https://github.com/charandesabathulla-eng"
+       target="_blank">
+       Visit My GitHub
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Charan Desabattulla</p>
+  <p>Learning Today | Building Tomorrow</p>
+</footer>
+
+</body>
+  </html>
